@@ -10,14 +10,10 @@ prod/<앱이름>.yaml   # 각 파일은 <앱>.image.tag 한 줄이 전부
 stg/<앱이름>.yaml    # 동일 형식 (stg는 서비스 앱만 존재 — 2026-10-04 stg 축소)
 ```
 
-운영 지원 앱: idp-api, idp-web, core-api, admin-web, proposal-web, design-web,
-live-web, tool-storybook, dolmen-api, dolmen-web (10개)
-stg 지원 앱: idp-api, idp-web, core-api, admin-web, dolmen-api, dolmen-web (6개)
+운영 지원 앱: idp-api, idp-web, core-api, admin-web, tool-storybook (5개)
+stg 지원 앱: idp-api, idp-web, core-api, admin-web (4개)
 
-Dolmen 운영 태그는 2026-10-23 최초 등록했다. 초기 태그는 Harbor에서 실제 확인한
-기존 prod 이미지이며, 신규 Application은 main 승격 빌드의 Jenkins 범프가 완료된 뒤 연결한다.
-이후 main 빌드·범프는 기존 파이프라인을 사용한다.
-운영 연결은 [Dolmen prod 런북](https://github.com/kimjoongwon/prj-devops/blob/main/docs/dolmen-prod-runbook.md)을 따른다.
+2026-12-12 proposal-web, design-web, cover-letter-web, live-web, dolmen-api, dolmen-web은 운영을 종료하고 태그 파일을 지웠다.
 
 ## 동작 방식
 
