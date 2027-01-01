@@ -2,4 +2,4 @@
 # 차트·환경설정은 prj-devops helm/applications/tool-storybook 에서 관리
 tool-storybook:
   image:
-    tag: "a0b72b944708"
+    tag: "e4e18a1f622a"
